@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <title>الطوارئ داخل الكلية - يد العون</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="yadAlaonLogo.png">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                if (t === 'dark') {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top-bar">
+    <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن الكشافة</a>
+        <a href="first-aid.html">الإسعافات الأولية</a>
+        <a href="emergency.html" class="active">الطوارئ</a>
+        <a href="contact.html">تواصل سريع</a>
+    </nav>
+
+    <div class="logo">
+        <img src="yadAlaonLogo.png" alt="شعار يد العون">
+    </div>
+
+    <div class="theme-toggle-wrapper">
+        <label class="theme-switch">
+            <input type="checkbox" class="theme-switch__checkbox" id="theme-checkbox">
+            <div class="theme-switch__container">
+                <div class="theme-switch__circle-container">
+                    <div class="theme-switch__sun-moon-container">
+                        <div class="theme-switch__moon">
+                            <div class="theme-switch__spot"></div>
+                            <div class="theme-switch__spot"></div>
+                            <div class="theme-switch__spot"></div>
+                        </div>
+                    </div>
+                    <div class="theme-switch__clouds"></div>
+                    <div class="theme-switch__stars-container">✦ ✦ ✦</div>
+                </div>
+            </div>
+        </label>
+    </div>
+</header>
+
+<main class="page">
+    <section class="section-card">
+        <h1>الطوارئ داخل الحرم الجامعي</h1>
+        <p class="page-lead">
+            سرعة الإبلاغ ووضوح وصف الحالة والموقع تساعد في وصول المساعدة بأسرع وقت.
+        </p>
+    </section>
+
+    <section class="section-card">
+        <h2>أهم أرقام الطوارئ</h2>
+        <table class="info-table">
+            <thead>
+            <tr>
+                <th>الجهة</th>
+                <th>الرقم</th>
+                <th>ملاحظات</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>الإسعاف</td>
+                <td>997</td>
+                <td>الرقم الرسمي للطوارئ الطبية.</td>
+            </tr>
+            <tr>
+                <td>العيادة الطبية</td>
+                <td>1234</td>
+                <td>للحالات الصحية داخل الحرم.</td>
+            </tr>
+            <tr>
+                <td>الأمن الجامعي</td>
+                <td>5678</td>
+                <td>تنظيم الموقع ومنع الزحام والمساعدة في النقل.</td>
+            </tr>
+            <tr>
+                <td>قائد فريق الكشافة</td>
+                <td>91011</td>
+                <td>متابعة الحالة والتنسيق مع بقية الأعضاء.</td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section-card">
+        <h2>خطوات سريعة عند الطوارئ</h2>
+        <ol class="simple-list">
+            <li>ابتعد عن مصدر الخطر إن وُجد دخان أو نار أو تماس كهربائي.</li>
+            <li>أبلغ أقرب عضو من الفريق أو الأمن الجامعي.</li>
+            <li>اتصل بالرقم المناسب واذكر نوع الحالة وموقعك بوضوح.</li>
+            <li>تجنب التجمّع حول المصاب واترك مساحة للفريق المختص.</li>
+        </ol>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2025 الليدر - عهد فادي </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

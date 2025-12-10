@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <title>يد العون - فريق الكشافة</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="yadAlaonLogo.png">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                if (t === 'dark') {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top-bar">
+    <nav class="main-nav">
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="about.html">عن الكشافة</a>
+        <a href="first-aid.html">الإسعافات الأولية</a>
+        <a href="emergency.html">الطوارئ</a>
+        <a href="contact.html">تواصل سريع</a>
+    </nav>
+
+    <div class="logo">
+        <img src="yadAlaonLogo.png" alt="شعار يد العون">
+    </div>
+
+    <div class="theme-toggle-wrapper">
+        <label class="theme-switch">
+            <input type="checkbox" class="theme-switch__checkbox" id="theme-checkbox">
+            <div class="theme-switch__container">
+                <div class="theme-switch__circle-container">
+                    <div class="theme-switch__sun-moon-container">
+                        <div class="theme-switch__moon">
+                            <div class="theme-switch__spot"></div>
+                            <div class="theme-switch__spot"></div>
+                            <div class="theme-switch__spot"></div>
+                        </div>
+                    </div>
+                    <div class="theme-switch__clouds"></div>
+                    <div class="theme-switch__stars-container">✦ ✦ ✦</div>
+                </div>
+            </div>
+        </label>
+    </div>
+</header>
+
+<main>
+    <section class="hero hero-grid">
+        <div class="hero-left">
+            <p class="eyebrow eyebrow-large">منصة يد العون</p>
+            <h1 class="hero-title">دليل الطوارئ والإسعافات داخل الحرم الجامعي</h1>
+            <p class="lead">
+                موقع مخصص لفريق الكشافة يوفّر إرشادات إسعافات أولية ووسيلة تواصل سريعة
+                داخل الحرم الجامعي لضمان استجابة فعّالة وقت الحاجة.
+            </p>
+            <div class="hero-actions">
+                <a href="first-aid.html" class="btn primary">ماذا أفعل الآن؟</a>
+                <button id="emergency-btn" class="btn ghost">حالة طارئة داخل الكلية</button>
+            </div>
+            <div class="meta-time">
+                <span id="current-time"></span><br>
+                <span id="current-date"></span> · <span id="current-hijri"></span>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="pill-list">
+                <div class="pill">
+                    <span class="pill-icon">⛑</span>
+                    <span>إرشادات مبسطة</span>
+                </div>
+                <div class="pill">
+                    <span class="pill-icon">📞</span>
+                    <span>أرقام فورية</span>
+                </div>
+                <div class="pill">
+                    <span class="pill-icon">🧭</span>
+                    <span>مسارات الطوارئ</span>
+                </div>
+                <div class="pill">
+                    <span class="pill-icon">📝</span>
+                    <span>إشعارات سريعة</span>
+                </div>
+            </div>
+            <div class="stats-row">
+                <div class="stat-box">
+                    <strong>997</strong>
+                    <span>الإسعاف</span>
+                </div>
+                <div class="stat-box">
+                    <strong>24/7</strong>
+                    <span>جاهزية الفريق</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-card">
+        <h2>ماذا يقدم موقع يد العون؟</h2>
+        <div class="feature-grid">
+            <article class="feature-card">
+                <h3>إرشادات إسعافات أولية</h3>
+                <p>خطوات واضحة ومختصرة للتعامل مع الحالات الصحية الشائعة داخل الحرم الجامعي.</p>
+            </article>
+            <article class="feature-card">
+                <h3>تواصل مع فريق الكشافة</h3>
+                <p>نماذج تواصل بسيطة تسهّل الوصول لأعضاء الفريق عند الحاجة.</p>
+            </article>
+            <article class="feature-card">
+                <h3>أرقام ومعلومات الطوارئ</h3>
+                <p>أهم الأرقام والنقاط المرجعية داخل الكلية وقت الحالات الطارئة.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="section-card">
+        <h2>دور فريق يد العون</h2>
+        <p class="page-lead">
+            وجود الفريق دعم حقيقي للطالب وقت ما يحتاج مساعدة أو توجيه داخل الحرم الجامعي.
+        </p>
+        <div class="three-cards">
+            <article class="mini-card">
+                <div class="mini-icon">⛑</div>
+                <h3>خدمة ومساندة</h3>
+                <p>مساندة الطلاب في المواقف المفاجئة داخل الكلية بتصرف هادئ ومنظم.</p>
+            </article>
+            <article class="mini-card">
+                <div class="mini-icon">📚</div>
+                <h3>توعية مبسّطة</h3>
+                <p>معلومات سهلة ومختصرة تساعدك تتصرف بشكل صحيح حتى تصل المساعدة.</p>
+            </article>
+            <article class="mini-card">
+                <div class="mini-icon">🤝</div>
+                <h3>روح الفريق</h3>
+                <p>تعزيز التعاون والمسؤولية بين الطلاب وجهات السلامة داخل الحرم.</p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2025 الليدر - عهد فادي </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

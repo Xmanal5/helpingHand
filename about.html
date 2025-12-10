@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <title>عن فريق الكشافة - يد العون</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="yadAlaonLogo.png">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                if (t === 'dark') {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top-bar">
+    <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html" class="active">عن الكشافة</a>
+        <a href="first-aid.html">الإسعافات الأولية</a>
+        <a href="emergency.html">الطوارئ</a>
+        <a href="contact.html">تواصل سريع</a>
+    </nav>
+
+    <div class="logo">
+        <img src="yadAlaonLogo.png" alt="شعار يد العون">
+    </div>
+
+    <div class="theme-toggle-wrapper">
+        <label class="theme-switch">
+            <input type="checkbox" class="theme-switch__checkbox" id="theme-checkbox">
+            <div class="theme-switch__container">
+                <div class="theme-switch__circle-container">
+                    <div class="theme-switch__sun-moon-container">
+                        <div class="theme-switch__moon">
+                            <div class="theme-switch__spot"></div>
+                            <div class="theme-switch__spot"></div>
+                            <div class="theme-switch__spot"></div>
+                        </div>
+                    </div>
+                    <div class="theme-switch__clouds"></div>
+                    <div class="theme-switch__stars-container">✦ ✦ ✦</div>
+                </div>
+            </div>
+        </label>
+    </div>
+</header>
+
+<main class="page">
+
+    <section class="section-card">
+        <h1>عن فريق الكشافة في الكلية</h1>
+        <p class="page-lead">
+            فريق الكشافة يجمع طلابًا يحبّون خدمة غيرهم، ويعتبرون مساعدة الآخرين مسؤولية قبل أن تكون نشاطًا.
+        </p>
+        <p>
+            من خلال الأنشطة والفعاليات داخل الحرم، يحاول الفريق أن يكون قريبًا من الطالب في التنظيم،
+            التوجيه، والمساندة وقت الحالات الطارئة أو المواقف اليومية.
+        </p>
+    </section>
+
+    <section class="section-card info-grid">
+        <div>
+            <h2>لماذا تم إنشاء موقع يد العون؟</h2>
+            <p>
+                ظهرت فكرة الموقع بعد مواقف متكررة داخل الكلية كان فيها الطلاب محتارين:
+                ماذا أفعل الآن؟ من أتواصل معه؟ وأين أذهب؟
+            </p>
+            <p>
+                الهدف أن يكون الموقع مرجعًا مبسّطًا وسريعًا يلخص أهم الإرشادات،
+                ويقرّب الطالب من فريق الكشافة وفرق الطوارئ داخل الحرم.
+            </p>
+        </div>
+
+        <div>
+            <h2>أهداف الفريق</h2>
+            <ul class="simple-list">
+                <li>نشر الوعي بالإسعافات الأولية بين الطلاب.</li>
+                <li>التنسيق مع العيادة والأمن الجامعي وقت الحالات الطارئة.</li>
+                <li>المشاركة في تنظيم الفعاليات والأنشطة داخل الكلية.</li>
+                <li>غرس روح التعاون والمسؤولية بين أعضاء الفريق.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section-card">
+        <h2>قيم الفريق</h2>
+        <div class="rating-wrapper">
+            <div class="radio">
+                <input type="radio" id="star5" name="rating" value="5">
+                <label for="star5">
+                    <svg viewBox="0 0 24 24" width="32">
+                        <path d="M12 .587l3.668 7.568L24 9.748l-6 5.848L19.335 24 12 19.897 4.665 24 6 15.596 0 9.748l8.332-1.593z"/>
+                    </svg>
+                </label>
+
+                <input type="radio" id="star4" name="rating" value="4">
+                <label for="star4">
+                    <svg viewBox="0 0 24 24" width="32">
+                        <path d="M12 .587l3.668 7.568L24 9.748l-6 5.848L19.335 24 12 19.897 4.665 24 6 15.596 0 9.748l8.332-1.593z"/>
+                    </svg>
+                </label>
+
+                <input type="radio" id="star3" name="rating" value="3">
+                <label for="star3">
+                    <svg viewBox="0 0 24 24" width="32">
+                        <path d="M12 .587l3.668 7.568L24 9.748l-6 5.848L19.335 24 12 19.897 4.665 24 6 15.596 0 9.748l8.332-1.593z"/>
+                    </svg>
+                </label>
+
+                <input type="radio" id="star2" name="rating" value="2">
+                <label for="star2">
+                    <svg viewBox="0 0 24 24" width="32">
+                        <path d="M12 .587l3.668 7.568L24 9.748l-6 5.848L19.335 24 12 19.897 4.665 24 6 15.596 0 9.748l8.332-1.593z"/>
+                    </svg>
+                </label>
+
+                <input type="radio" id="star1" name="rating" value="1">
+                <label for="star1">
+                    <svg viewBox="0 0 24 24" width="32">
+                        <path d="M12 .587l3.668 7.568L24 9.748l-6 5.848L19.335 24 12 19.897 4.665 24 6 15.596 0 9.748l8.332-1.593z"/>
+                    </svg>
+                </label>
+            </div>
+            <p class="rating-note">التقييم لأغراض العرض فقط ضمن مشروع المادة.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>© 2025 الليدر - عهد فادي </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

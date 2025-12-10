@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <title>تواصل سريع - يد العون</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="yadAlaonLogo.png">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                if (t === 'dark') {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top-bar">
+    <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن الكشافة</a>
+        <a href="first-aid.html">الإسعافات الأولية</a>
+        <a href="emergency.html">الطوارئ</a>
+        <a href="contact.html" class="active">تواصل سريع</a>
+    </nav>
+
+    <div class="logo">
+        <img src="yadAlaonLogo.png" alt="شعار يد العون">
+    </div>
+
+    <div class="theme-toggle-wrapper">
+        <label class="theme-switch">
+            <input type="checkbox" class="theme-switch__checkbox" id="theme-checkbox">
+            <div class="theme-switch__container">
+                <div class="theme-switch__circle-container">
+                    <div class="theme-switch__sun-moon-container">
+                        <div class="theme-switch__moon">
+                            <div class="theme-switch__spot"></div>
+                            <div class="theme-switch__spot"></div>
+                            <div class="theme-switch__spot"></div>
+                        </div>
+                    </div>
+                    <div class="theme-switch__clouds"></div>
+                    <div class="theme-switch__stars-container">✦ ✦ ✦</div>
+                </div>
+            </div>
+        </label>
+    </div>
+</header>
+
+<main class="page">
+    <section class="section-card">
+        <h1>نموذج تواصل سريع</h1>
+        <p class="page-lead">
+            استخدم هذا النموذج لإرسال استفسار أو إشعار بسيط داخل الكلية.
+        </p>
+    </section>
+
+    <section class="section-card">
+        <div id="form-message" class="form-message" aria-live="polite"></div>
+
+        <form class="contact-form">
+            <div class="form-row">
+                <label for="student-name">الاسم الكامل</label>
+                <input type="text" id="student-name" required>
+            </div>
+
+            <div class="form-row">
+                <label for="student-id">رقم الطالب / الطالبة</label>
+                <input type="text" id="student-id" required>
+            </div>
+
+            <div class="form-row">
+                <label for="case-type">نوع الحالة</label>
+                <select id="case-type" required>
+                    <option value="">اختر نوع الحالة</option>
+                    <option value="faint">إغماء</option>
+                    <option value="bleeding">نزيف</option>
+                    <option value="burn">حرق بسيط</option>
+                    <option value="other">أخرى</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="location">الموقع داخل الكلية</label>
+                <input type="text" id="location" placeholder="مثال: مبنى B - الدور الثاني">
+            </div>
+
+            <div class="form-row">
+                <label for="description">وصف مختصر للحالة أو الاستفسار</label>
+                <textarea id="description" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn primary">إرسال</button>
+        </form>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2025 الليدر - عهد فادي </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

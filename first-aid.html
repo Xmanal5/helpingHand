@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <title>الإسعافات الأولية - يد العون</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="yadAlaonLogo.png">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                if (t === 'dark') {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top-bar">
+    <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن الكشافة</a>
+        <a href="first-aid.html" class="active">الإسعافات الأولية</a>
+        <a href="emergency.html">الطوارئ</a>
+        <a href="contact.html">تواصل سريع</a>
+    </nav>
+
+    <div class="logo">
+        <img src="yadAlaonLogo.png" alt="شعار يد العون">
+    </div>
+
+    <div class="theme-toggle-wrapper">
+        <label class="theme-switch">
+            <input type="checkbox" class="theme-switch__checkbox" id="theme-checkbox">
+            <div class="theme-switch__container">
+                <div class="theme-switch__circle-container">
+                    <div class="theme-switch__sun-moon-container">
+                        <div class="theme-switch__moon">
+                            <div class="theme-switch__spot"></div>
+                            <div class="theme-switch__spot"></div>
+                            <div class="theme-switch__spot"></div>
+                        </div>
+                    </div>
+                    <div class="theme-switch__clouds"></div>
+                    <div class="theme-switch__stars-container">✦ ✦ ✦</div>
+                </div>
+            </div>
+        </label>
+    </div>
+</header>
+
+<main class="page">
+    <section class="section-card">
+        <h1>إرشادات الإسعافات الأولية</h1>
+        <p class="page-lead">
+            هذه الإرشادات تساعدك على التصرف الصحيح حتى وصول المساعدة الطبية المتخصصة.
+        </p>
+    </section>
+
+    <section class="section-card">
+        <h2>حالات شائعة داخل الكلية</h2>
+        <table class="info-table">
+            <thead>
+            <tr>
+                <th>الحالة</th>
+                <th>الأعراض</th>
+                <th>الإجراء السليم</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>الإغماء</td>
+                <td>دوخة أو سقوط مفاجئ مع فقدان وعي قصير.</td>
+                <td>تأكد من التنفس، أبعد الزحام، ارفع القدمين قليلًا، واتصل بالعيادة.</td>
+            </tr>
+            <tr>
+                <td>نزيف بسيط</td>
+                <td>خروج دم من الجلد دون جرح عميق.</td>
+                <td>اغسل بالماء، اضغط بقطعة قماش نظيفة، وراجع العيادة إذا استمر النزيف.</td>
+            </tr>
+            <tr>
+                <td>حروق بسيطة</td>
+                <td>احمرار وألم في الجلد دون فقاعات كبيرة.</td>
+                <td>برّد مكان الحرق بماء جارٍ لمدة 10–15 دقيقة، ولا تضع مواد شعبية.</td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section-card">
+        <h2>خطوات عامة قبل أي تصرّف</h2>
+        <ol class="simple-list">
+            <li>ابقَ هادئًا وقَيّم الوضع بسرعة.</li>
+            <li>تأكد أن المكان آمن لك وللمصاب.</li>
+            <li>اطلب المساعدة من أقرب مسؤول أو عضو من الفريق.</li>
+            <li>لا تحرك المصاب إذا شككت بوجود كسر أو إصابة في الرقبة أو الظهر.</li>
+        </ol>
+
+        <div class="tip-box">
+            الإسعافات الأولية تقلل الضرر وتحمي المصاب، لكنها لا تغني عن المختص الصحي.
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2025 الليدر - عهد فادي </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
